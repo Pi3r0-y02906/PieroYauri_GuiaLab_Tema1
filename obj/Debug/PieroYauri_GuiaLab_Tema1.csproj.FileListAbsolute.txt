@@ -1,0 +1,7 @@
+C:\Users\Usuario\Documents\Fundamentos de Programación\PieroYauri_GuiaLab_Tema1\bin\Debug\PieroYauri_GuiaLab_Tema1.exe.config
+C:\Users\Usuario\Documents\Fundamentos de Programación\PieroYauri_GuiaLab_Tema1\bin\Debug\PieroYauri_GuiaLab_Tema1.exe
+C:\Users\Usuario\Documents\Fundamentos de Programación\PieroYauri_GuiaLab_Tema1\bin\Debug\PieroYauri_GuiaLab_Tema1.pdb
+C:\Users\Usuario\Documents\Fundamentos de Programación\PieroYauri_GuiaLab_Tema1\obj\Debug\PieroYauri_GuiaLab_Tema1.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\Fundamentos de Programación\PieroYauri_GuiaLab_Tema1\obj\Debug\PieroYauri_GuiaLab_Tema1.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\Fundamentos de Programación\PieroYauri_GuiaLab_Tema1\obj\Debug\PieroYauri_GuiaLab_Tema1.exe
+C:\Users\Usuario\Documents\Fundamentos de Programación\PieroYauri_GuiaLab_Tema1\obj\Debug\PieroYauri_GuiaLab_Tema1.pdb
