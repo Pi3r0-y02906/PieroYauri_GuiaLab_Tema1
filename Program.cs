@@ -15,11 +15,11 @@ namespace PieroYauri_GuiaLab_Tema1
 
             if (nombre == "Isaias")
             {
-                Console.WriteLine("Bienvenido profesor al Lab_01");
+                Console.WriteLine("Prohibido su acceso, solo alumnos");
             }
             else
             {
-                Console.WriteLine("Prohibido su acceso, solo tutor");
+                Console.WriteLine("Bienvenidos compañeros al Lab_01");
             }
         }
     }
